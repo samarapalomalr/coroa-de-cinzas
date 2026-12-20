@@ -2,7 +2,7 @@
 
 Um RPG de fantasia clássica em pixel art que roda direto no navegador. Feito do zero em JavaScript puro, sem engine, sem framework e sem nenhuma imagem baixada: todos os sprites, cenários, efeitos e músicas são gerados por código.
 
-**Jogar:** COLE_AQUI_O_LINK_DA_VERCEL
+**Jogar:** https://coroacinza.vercel.app
 
 ![Tela de título do jogo](assets/og.png)
 
