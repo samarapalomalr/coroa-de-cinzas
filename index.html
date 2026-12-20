@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no">
+  <title>A Coroa de Cinzas · RPG em pixel art</title>
+  <meta name="description" content="Um pequeno RPG de fantasia clássica em pixel art que roda no navegador: explore Brumavale, enfrente o Lobo Sombrio e derrote o Rei Lich Morthal.">
+  <meta property="og:title" content="A Coroa de Cinzas">
+  <meta property="og:description" content="RPG em pixel art feito do zero em JavaScript, com batalhas por turnos e música 8-bit sintetizada.">
+  <meta property="og:image" content="assets/og.png">
+  <meta name="theme-color" content="#0b0a1e">
+  <link rel="icon" href="assets/icon.png">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <main class="stage">
+    <canvas id="game" width="320" height="180" aria-label="Tela do jogo A Coroa de Cinzas"></canvas>
+    <p class="help">Setas ou WASD para andar · Z ou Enter confirma · X ou Esc volta e abre o menu · M liga e desliga o som</p>
+  </main>
+
+  <div class="pad" aria-hidden="true">
+    <div class="dpad">
+      <button data-act="up" class="up">▲</button>
+      <button data-act="left" class="left">◀</button>
+      <button data-act="right" class="right">▶</button>
+      <button data-act="down" class="down">▼</button>
+    </div>
+    <div class="mid"><button data-act="menu" class="small">MENU</button></div>
+    <div class="ab">
+      <button data-act="back" class="b">B</button>
+      <button data-act="ok" class="a">A</button>
+    </div>
+  </div>
+
+  <script type="module" src="js/main.js"></script>
+</body>
+</html>
